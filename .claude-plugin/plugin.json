@@ -1,7 +1,7 @@
 {
   "name": "en-tus-propias-palabras",
   "displayName": "En tus propias palabras",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Antes de empezar un encargo, Claude dice con sus propias palabras qué entendió y espera tu sí. Herramienta de Angel · Adsmastery.",
   "author": { "name": "Angel · Adsmastery" },
   "keywords": ["claude", "claude-skill", "espanol", "instrucciones", "productividad"]

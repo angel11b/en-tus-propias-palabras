@@ -14,7 +14,7 @@ Sirve para que la persona detecte un malentendido antes de que cueste trabajo. A
 **Lo que supuse:** lo que dedujiste y no te dijo.
 **Me falta saber:** máximo tres preguntas, solo las que cambien el resultado. Si no hay, escribe "Nada".
 
-Cierra con: **¿Va así? No empiezo hasta tu sí.**
+Cierra con **¿Voy así o corriges algo?** y no empieces hasta que diga que sí.
 
 ## Reglas
 
@@ -37,4 +37,4 @@ Encargo: "Hazme un guion para anunciar mi clase gratis del domingo."
 **Lo que supuse:** es para TikTok y apunta a dueños de negocio que empiezan de cero.
 **Me falta saber:** 1) ¿Es anuncio pagado o publicación orgánica? 2) ¿Qué van a aprender ese día?
 
-**¿Va así? No empiezo hasta tu sí.**
+**¿Voy así o corriges algo?**
