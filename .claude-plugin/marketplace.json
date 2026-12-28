@@ -1,0 +1,8 @@
+{
+  "name": "adsmastery-palabras",
+  "owner": { "name": "Angel · Adsmastery" },
+  "description": "Skills de Angel · Adsmastery",
+  "plugins": [
+    { "name": "en-tus-propias-palabras", "source": "./", "description": "Claude te confirma qué entendió antes de empezar" }
+  ]
+}

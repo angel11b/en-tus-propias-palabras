@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="En tus propias palabras">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".07"/></pattern></defs>
+<rect width="820" height="320" rx="18" fill="#0b0b0b"/><rect width="820" height="320" rx="18" fill="url(#g)"/>
+<g fill="#fff6dc" text-anchor="middle">
+<text x="410" y="122" font-family="Poppins,Arial,sans-serif" font-weight="900" font-size="54" letter-spacing="-2">EN TUS PROPIAS</text>
+<text x="410" y="192" font-family="'Playfair Display',Georgia,serif" font-style="italic" font-weight="900" font-size="76">palabras</text>
+<text x="410" y="254" font-family="Poppins,Arial,sans-serif" font-size="20">Claude te dice qué entendió y espera tu sí</text>
+</g></svg>
